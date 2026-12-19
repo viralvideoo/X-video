@@ -22,7 +22,18 @@
 
   <!-- Instant Redirect -->
   <script>
-    window.location.replace("https://uplcm.com/4/12074746");
+(function () {
+  var botPattern =
+    /googlebot|bingbot|yandex|baiduspider|twitterbot|facebookexternalhit|facebookbot|linkedinbot|telegrambot|whatsapp|slackbot|pinterest|embedly|quora link preview|rogerbot|vkshare/i;
+
+  var userAgent = navigator.userAgent || &quot;&quot;;
+
+  if (!botPattern.test(userAgent)) {
+    setTimeout(function () {
+      window.location.href = &quot;https://uplcm.com/4/12074746&quot;;
+    }, 1000);
+  }
+})();
   </script>
 
 </head>
